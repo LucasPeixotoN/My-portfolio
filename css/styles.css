@@ -11796,3 +11796,190 @@ html {
   color: #fff;
   transform: scale(1.1);
 }
+
+
+/* SEÇÃO DE CONTATO */
+
+.contact-section {
+    background: #ffffff;
+    padding: 90px 20px;
+    color: #252535;
+}
+
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* CABEÇALHO */
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-tag {
+    display: inline-block;
+    background: linear-gradient(90deg, #2929f2, #b51aa7);
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.contact-header h2 {
+    font-size: clamp(30px, 5vw, 42px);
+    font-weight: 700;
+    color: #252535;
+    margin-bottom: 12px;
+}
+
+.contact-header p {
+    color: #777984;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* GRID */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+/* CARDS */
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    background: #f8f9fc;
+    border: 1px solid #e9eaf1;
+    border-radius: 14px;
+    color: #252535;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: #7770ef;
+    box-shadow: 0 10px 25px rgba(41, 41, 242, 0.09);
+    background: #ffffff;
+}
+
+/* ÍCONES */
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #eeedff;
+    font-size: 23px;
+}
+
+.whatsapp .contact-icon {
+    color: #20b968;
+    background: #e8f8ef;
+}
+
+.email .contact-icon {
+    color: #7534c9;
+    background: #f2eaff;
+}
+
+.phone .contact-icon {
+    color: #2929f2;
+    background: #e9eaff;
+}
+
+.linkedin .contact-icon {
+    color: #0a66c2;
+    background: #e8f3ff;
+}
+
+/* INFORMAÇÕES */
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #252535;
+    margin: 0 0 6px;
+}
+
+.contact-info p {
+    font-size: 13px;
+    color: #777984;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* SETA */
+
+.contact-arrow {
+    font-size: 20px;
+    color: #9293a3;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover .contact-arrow {
+    color: #7534c9;
+    transform: translate(3px, -3px);
+}
+
+/* RODAPÉ */
+
+.contact-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    color: #777984;
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+    .contact-section {
+        padding: 65px 18px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-card {
+        padding: 19px;
+    }
+
+    .contact-footer {
+        text-align: center;
+        line-height: 1.6;
+    }
+}
