@@ -11731,21 +11731,24 @@ html {
     width: 1.5vw;
     left: -2vw;
   }
+ 
   .card-link {
     text-decoration: none;
     color: inherit;
     display: block;
+  }
 }
+
 /* animação do cartão de projetos */
   .card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
-}
+    }
 
   .card:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 25px rgba(0, 212, 255, 0.15);
-}
+    }
 
 /* imagem dos cards de projetos */
 .project-img {
@@ -11792,5 +11795,4 @@ html {
 .whatsapp-float:hover {
   color: #fff;
   transform: scale(1.1);
-}
 }
