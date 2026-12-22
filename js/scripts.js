@@ -23,8 +23,15 @@ fetch('components/whatsapp.html')
 
 const projects = [
   {
+    title: "Barbearia Nunes",
+    description: "Uma landing page de uma barbearia no centro da cidade de Soorcaba onde foi utilizado HTML, CSS, javascript, bootstrap, node.js, github, github pages, google analitics, google search console e minificação do projeto.",
+    image: "assets/projeto2.png",
+    alt: "Captura de tela da loja Barbearia Nunes",
+    url: "https://lucaspeixoton.github.io/Landingpage_nunes/",
+  },
+  {
     title: "Glitch Flow Shop",
-    description: "Descreva aqui o projeto: o que faz, tecnologias usadas e seu papel.",
+    description: "Uma loja virtual de eletronicos utilizando banco de dados firebase, HTML, CSS, javascript, bootstrap, node.js, github e Netlify.",
     image: "assets/glitch_flow.png",
     alt: "Captura de tela da loja Glitch Flow Shop",
     url: "https://glitch-4c78b.web.app/",

@@ -11970,6 +11970,7 @@ html {
 /* RESPONSIVIDADE */
 
 @media (max-width: 650px) {
+
     .contact-section {
         padding: 65px 18px;
     }
@@ -11987,9 +11988,4 @@ html {
         text-align: center;
         line-height: 1.6;
     }
-}
-
-/*  */
-
-
-
+  }
